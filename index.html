@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clap Studio — montage vidéo pour Windows</title>
+<meta name="description" content="Clap Studio : logiciel de montage vidéo pour Windows. Essai gratuit de 3 jours, tout fonctionne sur votre ordinateur.">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --fond: #0f0f17; --carte: #191927; --bord: #2c2c44; --texte: #f2f2f8; --doux: #a5a5bd; --accent: #7c6cff; --accent2: #b06cff; --vert: #5be3a0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 "Segoe UI", system-ui, sans-serif; color: var(--texte); background: var(--fond); background-image: radial-gradient(900px 520px at 50% -140px, #3a2f8a 0%, transparent 70%); background-repeat: no-repeat; }
+  main { max-width: 980px; margin: 0 auto; padding: 56px 20px 40px; }
+  .tete { text-align: center; }
+  .tete img { width: 124px; height: 124px; border-radius: 28px; box-shadow: 0 18px 50px #7c6cff55; }
+  h1 { font-size: clamp(38px, 7vw, 60px); margin: 18px 0 4px; letter-spacing: -1px; text-wrap: balance; }
+  h1 span { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .version { display: inline-block; margin: 6px 0 14px; padding: 5px 14px; border-radius: 99px; border: 1px solid var(--accent); background: #7c6cff22; font-weight: 600; font-size: 14px; }
+  .accroche { color: var(--doux); font-size: 19px; max-width: 620px; margin: 0 auto 26px; text-wrap: balance; }
+  .bouton { display: inline-block; padding: 17px 34px; border-radius: 14px; background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #fff; font-weight: 700; font-size: 19px; text-decoration: none; box-shadow: 0 12px 34px #7c6cff66; transition: transform .15s; }
+  .bouton:hover { transform: translateY(-2px); } .bouton:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .sous { color: var(--doux); font-size: 14px; margin-top: 12px; }
+  .apercu { display: block; width: 100%; height: auto; margin: 44px 0 10px; border-radius: 14px; border: 1px solid var(--bord); box-shadow: 0 24px 70px #000a; }
+  h2 { font-size: 26px; margin: 52px 0 16px; text-align: center; }
+  .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+  .carte { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 18px 20px; }
+  .carte h3 { margin: 0 0 6px; font-size: 17px; } .carte p { margin: 0; color: var(--doux); font-size: 15px; }
+  .etapes { counter-reset: e; } .etapes .carte { position: relative; padding-left: 62px; }
+  .etapes .carte::before { counter-increment: e; content: counter(e); position: absolute; left: 18px; top: 18px; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); display: grid; place-items: center; font-weight: 700; }
+  .offre { text-align: center; } .offre .prix { font-size: 34px; font-weight: 800; margin: 4px 0; } .offre s { color: var(--doux); font-size: 17px; font-weight: 400; }
+  .offre.vedette { border-color: var(--accent); background: linear-gradient(180deg, #2a2458, var(--carte)); } .offre small { display: block; color: var(--vert); font-weight: 600; min-height: 20px; }
+  footer { color: var(--doux); font-size: 13px; text-align: center; margin-top: 56px; border-top: 1px solid var(--bord); padding-top: 20px; }
+  footer a { color: var(--doux); }
+</style>
+</head>
+<body>
+<main>
+  <div class="tete">
+    <img src="logo.png" alt="Logo de Clap Studio" width="124" height="124">
+    <h1>Clap <span>Studio</span></h1>
+    <div class="version" id="version">Dernière version</div>
+    <p class="accroche">Le logiciel de montage vidéo simple et complet pour Windows. Tout fonctionne sur votre ordinateur, sans compte et sans filigrane.</p>
+    <a class="bouton" href="https://github.com/Kurriox111/clap-studio/releases/latest/download/Clap-Studio-Installation.exe">Télécharger pour Windows</a>
+    <p class="sous" id="details">Windows 10 ou 11, 64 bits · essai gratuit de 3 jours · mises à jour automatiques</p>
+  </div>
+
+  <img class="apercu" src="apercu.png" alt="Fenêtre de Clap Studio : styles de texte à gauche, aperçu de la vidéo au centre, réglages à droite, timeline en bas" width="1920" height="1009">
+
+  <h2>Installer en 3 étapes</h2>
+  <div class="grille etapes">
+    <div class="carte"><h3>Téléchargez</h3><p>Cliquez sur « Télécharger pour Windows » : le fichier d’installation arrive dans vos Téléchargements.</p></div>
+    <div class="carte"><h3>Ouvrez le fichier</h3><p>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires » puis « Exécuter quand même ».</p></div>
+    <div class="carte"><h3>Montez vos vidéos</h3><p>Clap Studio se lance et se met ensuite à jour tout seul. L’essai gratuit dure 3 jours.</p></div>
+  </div>
+
+  <h2>Ce que vous pouvez faire</h2>
+  <div class="grille">
+    <div class="carte"><h3>Montage complet</h3><p>Couper, assembler, plusieurs pistes vidéo et audio, vitesse, images clés, fond vert, export jusqu’en 4K.</p></div>
+    <div class="carte"><h3>Textes stylés</h3><p>47 styles de texte prêts à l’emploi, 40 polices, dégradés, néons, lettres animées et sous-titres mot à mot.</p></div>
+    <div class="carte"><h3>Effets et transitions</h3><p>52 effets, 38 transitions, 31 filtres de couleur, miroir et modes de fusion.</p></div>
+    <div class="carte"><h3>Sous-titres automatiques</h3><p>Transcription et traduction faites sur votre PC, sans envoyer vos vidéos sur Internet.</p></div>
+    <div class="carte"><h3>Voix et son</h3><p>Voix de synthèse, nettoyage du bruit, séparation voix et musique, plus de 1 000 bruitages et près de 300 musiques libres.</p></div>
+    <div class="carte"><h3>Sauvegarde automatique</h3><p>Vos montages s’enregistrent tout seuls et se retrouvent dans « Mes montages ».</p></div>
+  </div>
+
+  <h2>Les offres</h2>
+  <div class="grille">
+    <div class="carte offre"><small>Pour commencer</small><h3>Essai gratuit</h3><div class="prix">0 €</div><p>3 jours pour tout essayer</p></div>
+    <div class="carte offre"><small></small><h3>1 mois</h3><div class="prix">4,99 €</div><p>Toutes les fonctions pendant 30 jours</p></div>
+    <div class="carte offre vedette"><small>Le plus avantageux</small><h3>À vie</h3><div class="prix">29 € <s>39 €</s></div><p>Un seul paiement, pour toujours · prix de lancement</p></div>
+  </div>
+  <p class="sous" style="text-align:center">Le code d’activation se demande à la personne qui vous a fourni Clap Studio, depuis le bouton 🔑 du logiciel.</p>
+
+  <footer>Clap Studio s’appuie sur des logiciels libres (FFmpeg, Electron, Whisper et d’autres) ; la liste et les licences sont dans la fenêtre « À propos » du logiciel.<br>
+  <a href="https://github.com/Kurriox111/clap-studio/releases">Toutes les versions</a></footer>
+</main>
+<script>
+// Affiche toujours la dernière version publiée ; sans réponse du serveur, le texte par défaut reste en place.
+fetch('https://api.github.com/repos/Kurriox111/clap-studio/releases/latest').then(r => r.ok ? r.json() : null).then(v => {
+  if (!v || !v.tag_name) return;
+  document.getElementById('version').textContent = 'Version ' + v.tag_name.replace(/^v/, '') + ' · ' + new Date(v.published_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  const exe = (v.assets || []).find(a => /\.exe$/.test(a.name));
+  if (exe) document.getElementById('details').textContent = 'Windows 10 ou 11, 64 bits · ' + Math.round(exe.size / 1048576) + ' Mo · essai gratuit de 3 jours · mises à jour automatiques';
+}).catch(() => {});
+</script>
+</body>
+</html>
